@@ -209,7 +209,7 @@ Emoticons e Tipos de Desafios
 ✅ 091. Implementar um cache LRU (Least Recently Used) simples usando `LinkedHashMap` 🗂️
 ✅ 092. Encontrar o caractere não repetido mais próximo do início de uma string 📝
 ✅ 093. Desafio do elevador (POO: simular subidas e descidas) 🐒
-⬜ 094. Calcular o fatorial de um número grande usando `BigInteger` 🔢
+✅ 094. Calcular o fatorial de um número grande usando `BigInteger` 🔢
 ⬜ 095. Usando `Stream`, converter uma lista de `String` em uma lista de `Integer` 🗂️
 ⬜ 096. Particionar uma lista de números em pares e ímpares usando `Collectors.partitioningBy` 🗂️
 ⬜ 097. Criar uma classe `Fracao` e implementar operações de soma e multiplicação 🐒
