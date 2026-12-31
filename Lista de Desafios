@@ -212,7 +212,7 @@ Emoticons e Tipos de Desafios
 ✅ 094. Calcular o fatorial de um número grande usando `BigInteger` 🔢
 ✅ 095. Usando `Stream`, converter uma lista de `String` em uma lista de `Integer` 🗂️
 ✅ 096. Particionar uma lista de números em pares e ímpares usando `Collectors.partitioningBy` 🗂️
-⬜ 097. Criar uma classe `Fracao` e implementar operações de soma e multiplicação 🐒
+✅ 097. Criar uma classe `Fracao` e implementar operações de soma e multiplicação 🐒
 ⬜ 098. Simular a propagação de um boato em uma rede de pessoas (usando matriz de adjacência) 🗂️
 
 ==============================================
