@@ -214,7 +214,7 @@ Emoticons e Tipos de Desafios
 ✅ 096. Particionar uma lista de números em pares e ímpares usando `Collectors.partitioningBy` 🗂️
 ✅ 097. Criar uma classe `Fracao` e implementar operações de soma e multiplicação 🐒
 ✅ 098. Simular a propagação de um boato em uma rede de pessoas (usando matriz de adjacência) 🗂️
-⬜ 099. Criar um `enum` `StatusPedido` (CRIADO, PAGO, ENVIADO, ENTREGUE) com descrição e um método que retorna o próximo status 🐒
+✅ 099. Criar um `enum` `StatusPedido` (CRIADO, PAGO, ENVIADO, ENTREGUE) com descrição e um método que retorna o próximo status 🐒
 ⬜ 100. Encontrar o menor número de conexões entre duas pessoas em uma rede (usando `Queue` e matriz de adjacência) 🗂️
 
 ==============================================
