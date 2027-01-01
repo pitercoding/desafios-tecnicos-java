@@ -259,7 +259,7 @@ Emoticons e Tipos de Desafios
 ⬜ 037. Triângulo de Floyd (1, 2 3, 4 5 6, ...) 🧩
 ⬜ 038. Simulação de caixa de supermercado (ler preço de produtos até o usuário digitar 0) 🧩
 ⬜ 039. Encontrar todos os números primos entre 1 e N 🔢
-⬜ 040. Calcular `x` elevado a `y` usando um laço `for` 🔢
+✅ 040. Calcular `x` elevado a `y` usando um laço `for` 🔢
 ✅ 041. Ler 5 números e, para cada um, dizer se é par ou ímpar 🧩
 ⬜ 042. Imprimir os 20 primeiros termos da sequência de Fibonacci 🔢
 ⬜ 043. Simular uma eleição com 3 candidatos, lendo votos até que o voto seja 0 🧩
