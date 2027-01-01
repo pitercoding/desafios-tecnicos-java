@@ -272,7 +272,7 @@ Emoticons e Tipos de Desafios
 ⬜ 050. Jogo do "Maior ou Menor": o programa sorteia um número e o usuário tenta adivinhar, recebendo dicas 🧩
 ⬜ 051. Ler uma frase e imprimir letra por letra com um pequeno delay entre elas 📝
 ⬜ 052. Simular um menu de banco (saque, depósito, saldo, sair) dentro de um `while(true)` 🧩
-⬜ 053. Encontrar o produto dos números ímpares de 1 a 15 🔢
+✅ 053. Encontrar o produto dos números ímpares de 1 a 15 🔢
 ⬜ 054. Desenhar uma moldura retangular no console com asteriscos 🧩
 ⬜ 055. Ler um número e verificar se ele é um "número capicua" (palíndromo numérico) 🔢
 ⬜ 056. Simular o crescimento populacional de duas cidades A e B, com taxas de crescimento diferentes, até que A ultrapasse B 🧩
