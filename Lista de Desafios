@@ -268,7 +268,7 @@ Emoticons e Tipos de Desafios
 ⬜ 046. Imprimir um tabuleiro de xadrez (8x8) usando 'X' e 'O' 🧩
 ⬜ 047. Validar entrada de usuário: pedir uma senha e só continuar quando a senha correta for digitada 🧩
 ⬜ 048. Calcular a soma dos elementos de uma diagonal principal de uma matriz quadrada 🗂️
-⬜ 049. Imprimir a sequência: 1, -2, 3, -4, 5, -6... até N 🧩
+✅ 049. Imprimir a sequência: 1, -2, 3, -4, 5, -6... até N 🧩
 ⬜ 050. Jogo do "Maior ou Menor": o programa sorteia um número e o usuário tenta adivinhar, recebendo dicas 🧩
 ⬜ 051. Ler uma frase e imprimir letra por letra com um pequeno delay entre elas 📝
 ⬜ 052. Simular um menu de banco (saque, depósito, saldo, sair) dentro de um `while(true)` 🧩
